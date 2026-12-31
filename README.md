@@ -1,5 +1,8 @@
 # F1 Lap-Time & Regenerative Braking Simulator
 
+**Live 3D Interactive App:** [https://anand0295.github.io/F1-Lap-Time-Regen-Braking-Simulator/](https://anand0295.github.io/F1-Lap-Time-Regen-Braking-Simulator/)  
+**Unified 8-Tab Pit-Wall HQ Portal:** [https://anand0295.github.io/F1-Race-Engineering-Command-Centre/](https://anand0295.github.io/F1-Race-Engineering-Command-Centre/)
+
 ## About Dataset
 
 Calibrated against real 2025 Formula 1 race telemetry (`data/f1_laps_raw.csv`, 13,491 laps from `TracingInsights-Archive/2025`), this project implements a quasi-steady-state point-mass lap-time simulator paired with an MGU-K regenerative braking and battery State-of-Charge (SoC) model.
